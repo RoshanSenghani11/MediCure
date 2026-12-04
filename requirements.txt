@@ -1,0 +1,14 @@
+flask
+python-dotenv
+pypdf
+pinecone
+langchain-core
+langchain-community
+langchain-pinecone
+langchain-huggingface
+langchain-text-splitters
+langchain-groq
+sentence-transformers
+langdetect
+deep-translator
+-e .
